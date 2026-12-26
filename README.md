@@ -10,18 +10,23 @@
 
 ## Capturas / vista general
 
-> *Coloca aquí tus capturas de pantalla (carpeta `screenshots/`). Sugerencias:*
+### Portada — cuenta atrás y botón Lanzar
+![Portada con cuenta atrás T−0:10 y botón Lanzar](screenshots/01-hero.png)
 
-| Vista | Descripción |
-|-------|-------------|
-| `01-hero.png` | Portada con cuenta atrás T−0:10 y botón «Lanzar» |
-| `02-stack.png` | Apilamiento despiezado: orbitador, tanque y propulsores |
-| `03-pad.png` | Plataforma con torre fija, estructura giratoria y trinchera de llamas |
-| `04-rollout.png` | Traslado del crawler desde el VAB hasta la rampa |
-| `05-hours.png` | Ciclo día/noche: amanecer → mediodía → atardecer → noche |
-| `06-launch.png` | Despegue con motores principales y nube de vapor |
+### Apilamiento — orbitador, tanque y propulsores
+![Apilamiento despiezado: orbitador, tanque y propulsores](screenshots/02-stack.png)
 
-*(Esta distribución no incluye capturas generadas; ábrela en el navegador y captura tus propias imágenes.)*
+### Plataforma — torre fija, estructura giratoria y trinchera
+![Plataforma con torre fija, estructura giratoria y trinchera de llamas](screenshots/03-pad.png)
+
+### Traslado — crawler desde el VAB hasta la rampa
+![Traslado del crawler desde el VAB hasta la rampa](screenshots/04-rollout.png)
+
+### Horas — ciclo día / noche
+![Ciclo día/noche: amanecer → mediodía → atardecer → noche](screenshots/05-hours.png)
+
+### Despegue — motores principales y nube de vapor
+![Despegue con motores principales y nube de vapor](screenshots/06-launch.png)
 
 ---
 
@@ -108,7 +113,7 @@ ascent-es/
 │   ├── site-zznhqB4v.json    ← medidas del pad / estructuras
 │   ├── stack-CXEGeBOX.json   ← datos del apilamiento
 │   └── vab-f2e1loQL.json     ← datos del VAB / crawlerway
-└── screenshots/              ← coloca aquí tus capturas
+└── screenshots/              ← capturas embebidas en este README
 ```
 
 Los **modelos 3D (.glb)** y las **fuentes .woff2** se cargan desde el CDN oficial del build (`cdn.jsdelivr.net/gh/VanhDc/aura-assets@ascent-v2/...`). Hace falta conexión a internet la primera vez.
@@ -121,7 +126,7 @@ Necesitas un servidor HTTP local (los módulos ES y el fetch de JSON no funciona
 
 ```bash
 # Opción A — Python
-cd ascent-es
+cd Ascent
 python3 -m http.server 8080
 
 # Opción B — Node
