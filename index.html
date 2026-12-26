@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ascent · El complejo de lanzamiento, en miniatura</title>
+  <meta name="description" content="Una plataforma de lanzamiento de la era del transbordador, medida a partir de los planos oficiales y situada sobre el terreno real, como una miniatura viva que puedes lanzar.">
+  <meta name="author" content="Ivan Requena Puig">
+  <link rel="icon" href="data:,">
+  <!-- Fuentes del CDN original del proyecto -->
+  <link rel="preload" href="https://cdn.jsdelivr.net/gh/VanhDc/aura-assets@ascent-v2/ascent/site/bundle/archivo-vf-BAnp2u3B.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="https://cdn.jsdelivr.net/gh/VanhDc/aura-assets@ascent-v2/ascent/site/bundle/geist-vf-DAuGZr65.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.186.1/build/three.module.js",
+      "three/webgpu": "https://cdn.jsdelivr.net/npm/three@0.186.1/build/three.webgpu.js",
+      "three/tsl": "https://cdn.jsdelivr.net/npm/three@0.186.1/build/three.tsl.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.186.1/examples/jsm/",
+      "three/examples/jsm/": "https://cdn.jsdelivr.net/npm/three@0.186.1/examples/jsm/",
+      "lenis": "https://cdn.jsdelivr.net/npm/lenis@1.3.26/dist/lenis.mjs",
+      "@c/index-CvSXUJiV.js": "./js/main.js"
+    }
+  }
+  </script>
+  <script type="module">
+    // Configuración base para que los assets del CDN resuelvan correctamente
+    window.__SFC = {
+      base: "https://cdn.jsdelivr.net/gh/VanhDc/aura-assets@ascent-v2/ascent/site/",
+      path: "",
+      search: location.search || "",
+      hash: location.hash || "",
+      routes: [],
+      cors: true,
+      raw: false,
+      store: { l: {}, s: {} },
+      workers: {},
+      data: {},
+      noUrlPatch: false,
+      gpuMs: 1500
+    };
+  </script>
+  
+  <script>
+    (function () {
+      var BASE = "https://cdn.jsdelivr.net/gh/VanhDc/aura-assets@ascent-v2/ascent/site/";
+      // Location-like object used by the minified bundle for URL resolution
+      window.__L = {
+        href: BASE + "index.html",
+        origin: "https://cdn.jsdelivr.net",
+        protocol: "https:",
+        host: "cdn.jsdelivr.net",
+        hostname: "cdn.jsdelivr.net",
+        pathname: "/gh/VanhDc/aura-assets@ascent-v2/ascent/site/index.html",
+        search: location.search || "",
+        hash: location.hash || "",
+        toString: function () { return this.href; }
+      };
+      window.__H = history;
+    })();
+  </script>
+
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <div class="loader" role="status">
+    <div class="loader-mark" aria-hidden="true"></div>
+    <p class="loader-line" aria-hidden="true"><i></i></p>
+    <span class="visually-hidden">Cargando la miniatura</span>
+  </div>
+  <a class="skip" href="#launch-control">Saltar al control de lanzamiento</a>
+  <canvas id="stage" class="stage" aria-label="Una miniatura viva de la plataforma de lanzamiento y su entorno"></canvas>
+  <div class="dip" aria-hidden="true"></div>
+  <div class="guides" aria-hidden="true"></div>
+  <header class="masthead">
+    <a class="mark" href="#launch" aria-label="Ascent, volver al lanzamiento"></a>
+    <div class="controls">
+      <nav class="chapter-nav glass arrive" style="--a:120ms" aria-label="Capítulos"></nav>
+      <div class="light picker" style="--a:200ms"></div>
+    </div>
+  </header>
+  <main id="content">
+    <section class="cover" id="launch" aria-labelledby="hero-title">
+      <div class="cover-copy">
+        <h1 id="hero-title" class="headline"></h1>
+      </div>
+      <div class="launch" id="launch-control">
+        <p class="clock d" aria-live="off"><span class="sign">T</span><span class="digits">−0:10</span></p>
+        <button class="hold glass arrive" style="--a:320ms" type="button" aria-describedby="hold-help">
+          <svg class="ring" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="29" pathLength="1"/></svg>
+          <span class="hold-label"></span>
+        </button>
+        <p id="hold-help" class="visually-hidden">La cuenta atrás se ejecuta sola. Pulsa para retenerla antes de que arranquen los motores principales, y de nuevo para reanudarla.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
